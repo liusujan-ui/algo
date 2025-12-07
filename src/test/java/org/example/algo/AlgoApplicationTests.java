@@ -11,6 +11,18 @@ class AlgoApplicationTests {
     @Autowired
     private loopExer loopExer;
 
+    private int i=0;
+
+    public void incr() {
+        i++;
+    }
+
+    @Test
+    public void test3(){
+        incr();
+        System.out.println(i);
+    }
+
     @Test
     void test12(){
         loopExer.loop1();
